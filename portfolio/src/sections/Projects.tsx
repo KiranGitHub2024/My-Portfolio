@@ -323,7 +323,7 @@ function ProjectModal({
 
 // ─── Bento Card Components ────────────────────────────────────────────────
 
-function HeroCard({ project, icon, onSelect }: { project: Project; icon: React.ElementType; onSelect: (e: React.MouseEvent) => void }) {
+function HeroCard({ project, icon: _icon, onSelect }: { project: Project; icon: React.ElementType; onSelect: (e: React.MouseEvent) => void }) {
   return (
     <div
       className="relative rounded-xl p-[1.5px] col-span-1 md:col-span-2 lg:col-span-3"
@@ -502,7 +502,7 @@ function MediumCard({ project, icon, index, onSelect }: { project: Project; icon
   );
 }
 
-function SmallCard({ project, icon, index, onSelect }: { project: Project; icon: React.ElementType; index: number; onSelect: (e: React.MouseEvent) => void }) {
+function SmallCard({ project, icon, index: _index , onSelect }: { project: Project; icon: React.ElementType; index: number; onSelect: (e: React.MouseEvent) => void }) {
   const Icon = icon;
   return (
     <motion.div
