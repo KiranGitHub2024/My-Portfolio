@@ -17,6 +17,20 @@ type Experience = {
 
 const technicalExperiences: Experience[] = [
   {
+    company: "Mercor",
+    initial: "M",
+    duration: "October 2026 - Present",
+    role: "AI Chat Generalist — LLM Evaluation (Freelance)",
+    isCurrent: true,
+    bullets: [
+      "Design realistic, complex, domain-specific tasks to evaluate the reasoning, problem-solving, and instruction-following capabilities of advanced Large Language Models.",
+      "Develop high-quality task scenarios with multiple decision points, contextual constraints, and realistic working materials to assess model performance.",
+      "Create structured evaluation frameworks including high-level task goals, measurable success criteria, and binary (Yes/No) evaluation checklists.",
+      "Evaluate Claude models through multi-turn conversations, assessing response accuracy, reasoning quality, contextual understanding, and ability to handle complex workflows.",
+      "Identify model weaknesses including logical inconsistencies, missed constraints, incomplete responses, and incorrect interpretations of provided information.",
+    ],
+  },
+  {
     company: "Turing",
     initial: "T",
     duration: "August 2026 - Present",
@@ -113,7 +127,6 @@ function CardContent({ exp }: { exp: Experience }) {
     >
       {/* Top row */}
       <div className="flex items-start gap-4">
-        {/* Monogram */}
         <div
           className={
             "w-10 h-10 rounded-lg border flex items-center justify-center shrink-0 transition duration-300 " +
@@ -146,7 +159,6 @@ function CardContent({ exp }: { exp: Experience }) {
             )}
           </div>
 
-          {/* Duration */}
           <div className="mt-1.5">
             <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full
                              text-xs bg-primary/10 text-primary border border-primary/20">

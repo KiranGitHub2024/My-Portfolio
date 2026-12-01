@@ -12,6 +12,7 @@ export default function Hero() {
     "Data Scientist",
     "AI Engineer",
     "Full Stack Developer & Data Analyst",
+    "Instructional Designer",
   ];
 
   const [text, setText] = useState("");
